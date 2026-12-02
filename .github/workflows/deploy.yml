@@ -1,16 +1,15 @@
 name: Taller1
 on:
   push: 
-    branches: 
-      - main
+    branches: [main]
   workflow_dispatch:
-
 permissions: 
   contents: read
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
+
     steps:
       - name: obtener el codigo
         uses: actions/checkout@v7

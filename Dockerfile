@@ -1,5 +1,8 @@
 FROM python:3.12-slim
 
+ARG TARGETPLATFORM
+LABEL org.opencontainers.image.platform=$"{TARGETPLATFORM}"
+
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1
 
